@@ -1,6 +1,6 @@
 # Macrodark
 
-Macrodark is a Florida LLC with a single founder, [Rómel García Muñoz](https://github.com/houseperu). AI powered software and digital services, including web development.
+Macrodark is an LLC with a single founder, [Rómel García Muñoz](https://github.com/houseperu). AI powered software and digital services, including web development.
 
 - Site: [www.macrodark.com](https://www.macrodark.com)
 - X: [@macrodark69](https://x.com/macrodark69)
